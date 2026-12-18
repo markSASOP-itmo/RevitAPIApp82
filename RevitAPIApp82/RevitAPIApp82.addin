@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type ="Command">
+		<Assembly>C:\Program Files\RevitAPITraining\RevitAPIApp82.dll</Assembly>
+		<AddInId>BA598855-2B02-4B04-B4A5-554A60D3F3F0</AddInId>
+		<FullClassName>RevitAPIApp82.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Экспорт в NWC</Text>
+		<Description>Экспорт текущего проекта в формат Navisworks (*.nwc)</Description>
+		<VisibilityMode>NotVisibleInFamily</VisibilityMode>
+	</AddIn>
+</RevitAddIns>
